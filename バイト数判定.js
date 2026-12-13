@@ -84,6 +84,11 @@
         if (mb >= 1) {
             console.log(`🔹 MB 換算:               ${mb} MB`);
         }
+        if(11264>sb3Bytes){
+            console.log("セーフ");
+        }else{
+            console.log("アウト")
+        };
         console.log("----------------------------------------");
 
     } catch (err) {
