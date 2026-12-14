@@ -80,7 +80,7 @@
         console.log("----------------------------------------");
         console.log(`🎉 【ZIP実測完了】 ${metaData.title}`);
         console.log(`🔹 .sb3 換算の総バイト数: ${sb3Bytes.toLocaleString()} bytes`);
-        console.log(`🔹 KB 換算:               ${kb} KB`);
+        console.log(`🔹 KB 換算:               ${kb} KiB`);
         if (mb >= 1) {
             console.log(`🔹 MB 換算:               ${mb} MB`);
         }
