@@ -69,7 +69,6 @@
         const content = await zip.generateAsync({
             type: "blob",
             compression: "DEFLATE",
-            compressionOptions: { level: 6 }
         });
 
         const sb3Bytes = content.size;
